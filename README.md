@@ -2,8 +2,7 @@
 
 A responsive library management web app for colleges and institutional libraries.
 
-**Live demo:** https://your-username.github.io/librix-project-website/
-
+**Live demo:** **Live demo:** https://kavya-shree1506.github.io/librix-project-website/
 ## Features
 - Dashboard with live statistics and charts
 - Book catalogue with search, filter, sort, add, edit and delete
